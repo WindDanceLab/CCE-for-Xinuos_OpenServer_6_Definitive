@@ -45,7 +45,7 @@ CCE 中文系统 for Xinuos OpenServer 6 &amp; 6 Definitive
 
 几个申明：
 
-1、ccev 2.1 for openserver 6 与 cce 0.51 for openserver 6 没有任何关系，两者是完全独立的两个中文平台，虽然都是由本人进行的移植，但是两者来源不通过，技术路线不同，不是同一个东西。
+1、ccev 2.1 for openserver 6 与 cce 0.51 for openserver 6 没有任何关系，两者是完全独立的两个中文平台，虽然都是由本人进行的移植，但是两者来源不同，技术路线不同，不是同一个东西。
 
 2、虽然这两个汉字系统都是由本人移植，尤其是 ccev 2.1 for openserver 6 几乎就是改写，但是这两套汉字系统的版权，都归原作者所有。
 
