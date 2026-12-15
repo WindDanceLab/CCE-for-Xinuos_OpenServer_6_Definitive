@@ -1,5 +1,8 @@
 # CCE-for-Xinuos_OpenServer_6_Definitive
 CCE 中文系统 for Xinuos OpenServer 6 &amp; 6 Definitive
+<img width="640" height="480" alt="image" src="https://github.com/user-attachments/assets/fae080f1-4e08-4bae-a263-2406a3c0e2c5" />
+
+
 这个是He Rui（ 从 cce 源码中只拿到了这个拼音缩写 ， 姑且就称为何锐吧）先生编写并开源的一个多字节终端控制平台，本人只是对其进行了修改，移植，版权归 He Rui（何锐）先生所有。
 
 本人移植这个 CCE 中文系统到 OpenServer 6 的过程与经历分享。
